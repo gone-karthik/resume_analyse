@@ -1,0 +1,158 @@
+/* simple, pleasant styling */
+
+:root {
+    --bg: #071526;
+    --card: #0b2130;
+    --accent: #60a5fa;
+    --accent2: #7dd3fc;
+    --muted: #94a3b8;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, Roboto, "Segoe UI", Arial;
+}
+
+body,
+html,
+#root {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(180deg, #071026 0%, #071b2b 100%);
+    color: #e6eef6;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    padding: 18px 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex: 1;
+}
+
+.left {
+    flex: 1;
+    min-width: 360px;
+}
+
+.right {
+    width: 420px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.upload-area {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.file-button {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dashed rgba(255, 255, 255, 0.04);
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.btn {
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    color: #04202b;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.progress {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress>i {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: width 300ms ease;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.resume-card {
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+}
+
+.resume-title {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.resume-meta {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--accent2);
+    font-weight: 700;
+}
+
+.details-panel {
+    padding: 12px;
+}
+
+.small {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.footer {
+    padding: 12px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    text-align: center;
+    color: var(--muted);
+}
